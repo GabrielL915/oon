@@ -9,7 +9,7 @@ import (
 	"fyne.io/fyne/v2/container"
 	"fyne.io/fyne/v2/widget"
 
-	"github.com/gabriell915/oon/internal/config"
+	"github.com/GabrielL915/oon/internal/config"
 )
 
 func (a *App) buildIdleView() fyne.CanvasObject {

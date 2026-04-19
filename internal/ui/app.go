@@ -16,11 +16,11 @@ import (
 	"fyne.io/fyne/v2/storage"
 	"fyne.io/fyne/v2/widget"
 
-	"github.com/gabriell915/oon/internal/audio"
-	"github.com/gabriell915/oon/internal/config"
-	"github.com/gabriell915/oon/internal/logger"
-	"github.com/gabriell915/oon/internal/transcribe"
-	"github.com/gabriell915/oon/internal/update"
+	"github.com/GabrielL915/oon/internal/audio"
+	"github.com/GabrielL915/oon/internal/config"
+	"github.com/GabrielL915/oon/internal/logger"
+	"github.com/GabrielL915/oon/internal/transcribe"
+	"github.com/GabrielL915/oon/internal/update"
 )
 
 type State int

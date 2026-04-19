@@ -9,7 +9,7 @@ import (
 	"time"
 )
 
-const apiURL = "https://api.github.com/repos/gabriell915/oon/releases/latest"
+const apiURL = "https://api.github.com/repos/GabrielL915/oon/releases/latest"
 
 type Release struct {
 	TagName string `json:"tag_name"`

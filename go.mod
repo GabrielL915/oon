@@ -1,4 +1,4 @@
-module github.com/gabriell915/oon
+module github.com/GabrielL915/oon
 
 go 1.25.6
 

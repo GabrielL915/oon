@@ -4,11 +4,11 @@ import (
 	"log"
 	"os"
 
-	"github.com/gabriell915/oon/internal/audio"
-	"github.com/gabriell915/oon/internal/config"
-	"github.com/gabriell915/oon/internal/logger"
-	"github.com/gabriell915/oon/internal/transcribe"
-	"github.com/gabriell915/oon/internal/ui"
+	"github.com/GabrielL915/oon/internal/audio"
+	"github.com/GabrielL915/oon/internal/config"
+	"github.com/GabrielL915/oon/internal/logger"
+	"github.com/GabrielL915/oon/internal/transcribe"
+	"github.com/GabrielL915/oon/internal/ui"
 )
 
 func main() {
