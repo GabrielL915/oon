@@ -1,0 +1,10 @@
+/oon.exe
+/oon
+internal/transcribe/assets/ggml-*.bin
+internal/transcribe/assets/whisper/
+*.wav
+.vscode/
+.idea/
+.claude/
+dist/
+whisper-release.json
